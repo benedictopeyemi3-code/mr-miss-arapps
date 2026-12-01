@@ -1,0 +1,245 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+.screen-one {
+  height: 100vh;
+  background: url("../screen-one-bg.jpg"), #fff;
+}
+
+.screen-one {
+  background-image: url("../portriat-screen-one-bg.jpg"), #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.layer-one {
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-size: cover;
+  height: 70vh;
+  display: flex;
+  padding-top: 70px;
+
+  button {
+    height: 40px;
+    width: 200px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(to right, rgb(255, 187, 0), #fff, gold);
+  }
+  button:hover {
+    background: transparent;
+    box-shadow: 0 0 4px 4px gold;
+    color: #fff;
+  }
+
+  button:active {
+    background: linear-gradient(to right, rgb(255, 187, 0), #fff, gold);
+    color: black;
+  }
+
+  h2 {
+    font-size: 45px;
+    text-align: center;
+    margin-top: -10px;
+  }
+
+  .head-two {
+    color: gold;
+    margin-top: -20px;
+  }
+
+  p {
+    text-align: center;
+    margin-top: -20px;
+  }
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20%;
+  background-color: black;
+  margin-bottom: 30px;
+
+  ul {
+    a {
+      color: #fff;
+      text-decoration: none;
+      width: 60%;
+      margin-right: 8px;
+      margin-left: 9px;
+    }
+  }
+  button {
+    width: 150px;
+    height: 30px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background: linear-gradient(to right, rgb(255, 187, 0), #fff, gold);
+  }
+
+  button:hover {
+    background: transparent;
+    box-shadow: 0 0 4px 4px gold;
+    color: #fff;
+  }
+
+  button:active {
+    background: linear-gradient(to right, rgb(255, 187, 0), #fff, gold);
+    color: black;
+  }
+  h3 {
+    color: #fff;
+  }
+}
+
+@media (max-width: 800px) {
+  .screen-one {
+    background-image: url("../portriat-screen-one-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .layer-one {
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .navigation {
+    ul {
+      display: none;
+      overflow: hidden;
+    }
+
+    button {
+      width: 100px;
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .layer-one {
+    h2 {
+      font-size: 25px;
+    }
+
+    p {
+      width: 80%;
+    }
+  }
+}
+
+@media (max-wdth: 300px) {
+  .layer-one {
+    h2 {
+      font-size: 10px;
+    }
+  }
+}
+
+/* .modal {
+  height: 100vh;
+  width: 100%;
+  background: #ffffff65;
+  z-index: 1;
+  
+} */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark semi-transparent backdrop */
+  display: flex;
+  justify-content: center;
+  align-items: center;     
+  z-index: 1000;           
+}
+
+.modal-content {
+  background: black;
+  color: #f8f6f6;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 60%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  height: 300px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+ 
+
+  .payment-btn-grp{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+
+
+button{
+  width: 80%;
+  background: transparent;
+  box-shadow: 0 0 3px 3px gold;
+  color: #fff;
+
+} 
+
+button:hover {
+  transform: translateY(-2px);
+  transition:all 0.4s ease;
+  background: transparent;
+  color: #fff;
+
+}
+
+ .close{
+    margin-top: 30px;
+    color: black;
+    font-weight: bold;
+    background: linear-gradient(to right, rgb(255, 187, 0), #fff, gold);
+
+  }
+}
+
+  h3{
+    text-align: center;
+  }
+}
+
+/* 1. Define the smooth fade-up animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.layer-one > *:not(.modal) {
+  opacity: 0; 
+  animation: fadeSlideUp 0.8s ease-out forwards;
+}
+
+.layer-one > *:nth-child(1) { animation-delay: 0.1s; }  
+.layer-one > *:nth-child(2) { animation-delay: 0.3s; } 
+.layer-one > *:nth-child(3) { animation-delay: 0.5s; } 
+.layer-one > *:nth-child(4) { animation-delay: 0.7s; } 
+.layer-one > *:nth-child(5) { animation-delay: 0.9s; } 
