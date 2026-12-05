@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { TiTicket } from "react-icons/ti";
 import { TbBrandWhatsappFilled } from "react-icons/tb";
 import { MdOutlinePayments } from "react-icons/md";
-
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+// import EventOverall from "./Event"
 const LayerOne = () => {
 
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -11,9 +12,10 @@ const LayerOne = () => {
         <div className="layer-one">
             <p>LAGOS STATE UNIVERSITY</p>
             <h2>WHO WILL BE THE NEXT ?</h2>
-            <h2 className="head-two">MR AND MISS LASU ARAPSS</h2>
+            <h2 className="head-two">MR AND MISS ARAPSS LASU</h2>
             <p>An unforgettable celebration of confidence, Elegance, talent and personality</p>
 <button onClick={() => setIsModalOpen(true)}>GET YOUR TICKET</button>
+<Link to="/EventOverall">Event Details</Link>
                 {isModalOpen && (
                 <div className="modal">
                     <div className="modal-content">
@@ -21,7 +23,7 @@ const LayerOne = () => {
                         <div className="payment-btn-grp"> 
                             <button> <TbBrandWhatsappFilled /> Book Your Ticket via WhatsApp </button>
                             <button> <MdOutlinePayments /> Pay Directly on Website</button>
-                            
+
                         <button className="close" onClick={() => setIsModalOpen(false)}>
                             Close
                         </button>
@@ -42,13 +44,14 @@ const Nav = () => {
             <ul>
                 <a href="">Home</a>
                 <a href="">About</a>
-                <a href="">Event Details</a>
+                <Link to="/EventOverall">Event Details</Link>
             </ul>
 
-            <button>Vote</button>
+           <Link to="/Contestant"><button>Vote</button></Link>
         </div>
     )
 }
+
 
 const ScreenOne = () => {
     return (
