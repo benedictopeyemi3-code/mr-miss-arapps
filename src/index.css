@@ -667,6 +667,8 @@ body {
     h5{
       font-size: 15px;
     }
+
+    
   }
 
   .payment-info {
@@ -675,6 +677,8 @@ body {
     justify-content: center;
     align-items: center;
     /* gap: 10px; */
+
+    
 
     span{
       width: 25%;
@@ -691,6 +695,15 @@ body {
     color: #fff;
     background-color: green;
   }
+
+  a{
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: auto;
+      width: 100%;
+    }
 }
 
 @media(max-width: 900px) {
@@ -739,9 +752,10 @@ body {
 }
 
 @media(max-width: 600px) {
-  .event{
+  .event,.payment{
     height: auto;
-    padding-bottom: 50px;
+    
+    padding-bottom: 70px;
 
   }
 }

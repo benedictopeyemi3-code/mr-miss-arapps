@@ -46,7 +46,7 @@ const PaymentLayOut = () => {
                     <p>Upload the reciept to the admin below to complete your payment</p>
                 </span>
             </div>
-            <button >Confirm Payment On Whatsapp</button>
+            <a href="https://wa.link/ejb0u0"><button >Confirm Payment On Whatsapp</button></a>
         </div>
     )
 }
