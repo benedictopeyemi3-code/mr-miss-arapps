@@ -713,6 +713,9 @@ body {
  .payment-details {
     width: 80%;
     border: none;
+    height: auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
     background-color: #ffffff46;
     h5,p{
       font-size: 18px;
@@ -747,14 +750,14 @@ body {
 
 .detailing-grp-two {
   p{
-    width: 80%;
+    width: 70%;
   }
 }
 
 @media(max-width: 600px) {
   .event,.payment{
     height: auto;
-    
+
     padding-bottom: 70px;
 
   }
