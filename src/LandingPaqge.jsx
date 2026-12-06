@@ -21,7 +21,7 @@ const LayerOne = () => {
                     <div className="modal-content">
                         <h3> <TiTicket /> Get a Ticket</h3>
                         <div className="payment-btn-grp"> 
-                            <button> <TbBrandWhatsappFilled /> Book Your Ticket via WhatsApp </button>
+                           <a href="https://wa.link/x69cfa"><button> <TbBrandWhatsappFilled /> Book Your Ticket via WhatsApp </button></a>
                           <Link to="/Payment"><button> <MdOutlinePayments /> Get Transfer Details</button></Link>
 
                         <button className="close" onClick={() => setIsModalOpen(false)}>
