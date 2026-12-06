@@ -655,10 +655,14 @@ body {
   .payment-details {
     border: 1px solid goldenrod;
     width: 40%;
-    height: 47vh;
+    /* height: 47vh; */
+    height: auto;
+    padding: 20px;
     border-radius: 10px;
     margin: auto;
     padding-left: 20px;
+    padding-bottom: 20px;
+    padding-top: 10px;
 
     h5{
       font-size: 15px;
@@ -718,4 +722,26 @@ body {
   }
 
   
+}
+
+@media(max-width: 600px) {
+  .navigation {
+    h3{
+      font-size: 15px;
+    }
+  }
+}
+
+.detailing-grp-two {
+  p{
+    width: 80%;
+  }
+}
+
+@media(max-width: 600px) {
+  .event{
+    height: auto;
+    padding-bottom: 50px;
+
+  }
 }

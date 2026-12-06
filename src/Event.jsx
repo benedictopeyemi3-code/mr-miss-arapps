@@ -30,10 +30,10 @@ const EventComponent = () => {
     <p>Time: TBA</p>
     <p>Venue: TBA</p>
 </div>
-<div>
+<div className='detailing-grp-two'>
     <h5>Event Focus</h5>
-    <p>Theme: TBA</p>
-    <p>Organizers: TBA</p>
+    <p>Theme: Beauty & Modesty</p>
+    <p>Organizers: The exceptional administrator from the office of social director(Realola)</p>
 </div>
 </div>
 
