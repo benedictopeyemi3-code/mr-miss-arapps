@@ -762,3 +762,146 @@ body {
 
   }
 }
+
+.event-general {
+background-color: #020007;
+height: auto;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+
+.navigation {
+  display: none;
+  overflow: hidden;
+}
+}
+
+.event-poster {
+height: 100vh;
+width: 40%;
+background-position: center;
+background-size: contain;
+
+img{
+  height: 100vh;
+  width: 100%;
+}
+.img-two {
+  display: none;
+  overflow: hidden;
+}
+}
+
+.event-note {
+  height: auto;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: column;
+
+  h3{
+    color: #fff;
+    padding-top: -50px;
+    padding-bottom: -50px;
+  }
+ 
+
+  button{
+    width: 84%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    background: linear-gradient(to right, gold, white, gold);
+  }
+
+  .btn-note-two {
+    background: transparent;
+    box-shadow: 0 0 2px 2px gold;
+    font-weight: bold;
+    font-size: 15px;
+    color: #fff;
+  }
+a{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+}
+
+.event-note-one {
+  color: white;
+  background: #ffffff2d;
+  width: 80%;
+  border-radius: 10px;
+  padding: 10px;
+  h5{
+    color: gold;
+  }
+}
+
+.event-note-two {
+  background: #ffffff2d;
+  color: white;
+  width: 80%;
+  border-radius: 10px;
+  padding: 10px;
+  h5{
+    color: gold;
+  }
+}
+
+@media(max-width: 900px) {
+  .event-general {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding-bottom: 20vh;
+
+    .navigation {
+      display: inline-flex;
+      overflow: visible;
+      gap: 20%;
+    }
+  }
+
+  .event-note {
+    width: 100%;
+    button{
+      font-weight: lighter;
+    }
+  }
+
+  .event-poster{
+    width: 100%;
+    height: 40vh;
+
+    .img-one {
+      display: none;
+    }
+
+    .img-two {
+      height: 40vh;
+      display: block;
+      position: relative;
+    }
+
+    img{
+
+    }
+  }
+}
+
+.event-heading {
+  display: block;
+  height: 300px;
+  gap: -30px;
+  border: 1px solid gold;
+}
