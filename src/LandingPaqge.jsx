@@ -15,7 +15,7 @@ const LayerOne = () => {
             <h2 className="head-two">MR AND MISS ARAPSS LASU</h2>
             <p>An unforgettable celebration of confidence, Elegance, talent and personality</p>
 <button onClick={() => setIsModalOpen(true)}>GET YOUR TICKET</button>
-<Link to="/EventOverall">Event Details</Link>
+<Link to="/EventGeneral">Event Details</Link>
                 {isModalOpen && (
                 <div className="modal">
                     <div className="modal-content">
@@ -44,7 +44,7 @@ const Nav = () => {
             <ul>
                 <a href="">Home</a>
                 <a href="">About</a>
-                <Link to="/EventOverall">Event Details</Link>
+                <Link to="/EventGeneral">Event Details</Link>
             </ul>
 
            <Link to="/Contestant"><button>Vote</button></Link>
