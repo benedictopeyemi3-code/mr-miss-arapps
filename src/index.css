@@ -542,19 +542,32 @@ body {
 .contestant-card {
   color: #fff;
   height: 30vh;
-  height: 400px;
-  padding-left: 20px;
+  height: auto;
+  /* padding-left: 20px; */
+  padding-bottom: 20px;
   display: flex;
   flex-direction: column;
   border-radius: 10px;
+  /* padding-top: 10px; */
   background-color: rgba(248, 248, 245, 0.247);
+img {
+  height: 400px;
+  width: 100%;
+  margin: auto;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
 
+}
   button {
     width: 80%;
     border: none;
     background-color: gold;
-    height: 25px;
+    height: 30px;
     border-radius: 10px;
+    margin-left: 20px;
+  }
+  h3{
+    margin-left: 20px;
   }
 }
 
@@ -562,6 +575,7 @@ body {
   /* width: 300px; */
   p {
     width: 80%;
+    margin-left: 10px;
   }
 }
 
