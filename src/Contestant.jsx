@@ -409,7 +409,7 @@ const ContestantList = ({ selectedCategory }) => {
                     )}
 
                     <h3>{contestant.name}</h3>
-                    {/* <p>Votes: {contestant.votes_count ?? 0}</p> */}
+                    <p>Votes: {contestant.votes_count ?? 0}</p>
 
                     <button
                         type="button"
