@@ -116,9 +116,9 @@ const EventNote = () => {
 
                 <div className="event-note-one">
                     <h5>Event Information</h5>
-                    <p>Date: TBA</p>
-                    <p>Time: TBA</p>
-                    <p>Venue: TBA</p>
+                    <p>Date: 17th Dec</p>
+                    <p>Time: 10:00</p>
+                    <p>Venue: Theatre Art Auditorium</p>
                 </div>
                 <div className='event-note-two'>
                     <h5>Event Focus</h5>

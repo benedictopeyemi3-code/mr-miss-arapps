@@ -6,6 +6,7 @@ import EventGeneral from "./Event"
 import ScreenOne from "./LandingPaqge"
 import Contestant from "./Contestant.jsx"
 import './index.css'
+import AdminOverall from "./Admin.jsx"
 import App from './App.jsx'
 import Payment from './PaymentPage.jsx'
 Reactdom.createRoot(document.getElementById('root')).render(
@@ -17,6 +18,7 @@ Reactdom.createRoot(document.getElementById('root')).render(
   <Route path="/ScreenOne" element={<ScreenOne />} />
   <Route path="/Contestant" element={<Contestant />} />
   <Route path="/Payment" element={<Payment />} />
+  <Route path="/Admin" element={<Admin />} />
   </Routes>
   </BrowserRouter>
   </StrictMode>,
